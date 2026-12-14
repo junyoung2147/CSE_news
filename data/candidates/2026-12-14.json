@@ -1,0 +1,1204 @@
+{
+ "generated_at": "2026-12-14T11:13:51+09:00",
+ "window": {
+  "start": "2026-12-07T11:13:51+09:00",
+  "end": "2026-12-14T11:13:51+09:00"
+ },
+ "sources_status": [
+  {
+   "name": "hf_daily_papers",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "HTTPError: 400 Client Error: Bad Request for url: https://huggingface.co/api/daily_papers?date=2026-12-14"
+  },
+  {
+   "name": "anthropic_news",
+   "ok": true,
+   "fetched": 1,
+   "kept": 1,
+   "error": null
+  },
+  {
+   "name": "openai_news",
+   "ok": true,
+   "fetched": 12,
+   "kept": 12,
+   "error": null
+  },
+  {
+   "name": "deepmind_blog",
+   "ok": true,
+   "fetched": 4,
+   "kept": 4,
+   "error": null
+  },
+  {
+   "name": "meta_ai_blog",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "name": "github_trending",
+   "ok": true,
+   "fetched": 19,
+   "kept": 15,
+   "error": null
+  },
+  {
+   "name": "hacker_news",
+   "ok": true,
+   "fetched": 389,
+   "kept": 20,
+   "error": null
+  },
+  {
+   "name": "geeknews",
+   "ok": true,
+   "fetched": 20,
+   "kept": 15,
+   "error": null
+  }
+ ],
+ "items": [
+  {
+   "id": "url:53dcdd769bcd6b03",
+   "source": "anthropic_news",
+   "also_seen_in": [
+    "hacker_news"
+   ],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://anthropic.com/news/risk-report-updates",
+   "published_at": "2026-12-10T00:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 126,
+    "hn_comments": 110,
+    "hn_url": "https://news.ycombinator.com/item?id=50850547"
+   }
+  },
+  {
+   "id": "url:a0beaac744c1327e",
+   "source": "openai_news",
+   "also_seen_in": [
+    "hacker_news"
+   ],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "published_at": "2026-12-11T19:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1745,
+    "hn_comments": 995,
+    "hn_url": "https://news.ycombinator.com/item?id=50857431"
+   }
+  },
+  {
+   "id": "url:e9e709dd7903baff",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "published_at": "2026-12-11T00:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:6038bf24f14a4bd6",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "published_at": "2026-12-10T15:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:26704865ba4f1c54",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "published_at": "2026-12-10T14:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:869e6acd58c424da",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "published_at": "2026-12-10T12:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:f21ee4ef23ad2b69",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "published_at": "2026-12-10T08:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:550e879ddd76b94f",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "published_at": "2026-12-09T18:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:cb517d005a384349",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "published_at": "2026-12-09T16:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:e76431827bf285ba",
+   "source": "openai_news",
+   "also_seen_in": [
+    "hacker_news"
+   ],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "How much water and electricity does AI use?",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "published_at": "2026-12-09T09:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 265,
+    "hn_comments": 283,
+    "hn_url": "https://news.ycombinator.com/item?id=50828791"
+   }
+  },
+  {
+   "id": "url:32a73805d6620782",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "published_at": "2026-12-08T18:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:cc87b25e86111816",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "published_at": "2026-12-08T08:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:9d8294588bf0e28a",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "published_at": "2026-12-08T05:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:dd771960aa9cfc89",
+   "source": "deepmind_blog",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+   "published_at": "2026-12-11T14:59:34+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:2ec9060bd9533f2e",
+   "source": "deepmind_blog",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+   "published_at": "2026-12-10T17:06:40+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:309d0c9ecfc1484b",
+   "source": "deepmind_blog",
+   "also_seen_in": [
+    "hacker_news"
+   ],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+   "published_at": "2026-12-10T13:59:25+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 322,
+    "hn_comments": 54,
+    "hn_url": "https://news.ycombinator.com/item?id=50838361"
+   }
+  },
+  {
+   "id": "url:dae8af6d855396c0",
+   "source": "deepmind_blog",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+   "published_at": "2026-12-08T14:20:38+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "gh:stablyai/orca",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "published_at": null,
+   "score": 19830,
+   "score_type": "stars_this_week",
+   "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "TypeScript"
+   }
+  },
+  {
+   "id": "gh:niko1221/strata",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "published_at": null,
+   "score": 9653,
+   "score_type": "stars_this_week",
+   "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "C++"
+   }
+  },
+  {
+   "id": "gh:magnitudedev/magnitude",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "published_at": null,
+   "score": 8800,
+   "score_type": "stars_this_week",
+   "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Rust"
+   }
+  },
+  {
+   "id": "gh:hindsightai/hindsight",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "published_at": null,
+   "score": 7709,
+   "score_type": "stars_this_week",
+   "summary": "Hindsight: Agent Memory That Learns",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:tt-a1i/archify",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "published_at": null,
+   "score": 5253,
+   "score_type": "stars_this_week",
+   "summary": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "JavaScript"
+   }
+  },
+  {
+   "id": "gh:rindig/icm-architect",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "RinDig/icm-architect",
+   "url": "https://github.com/RinDig/icm-architect",
+   "published_at": null,
+   "score": 5251,
+   "score_type": "stars_this_week",
+   "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:langbot-app/langbot",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "published_at": null,
+   "score": 4981,
+   "score_type": "stars_this_week",
+   "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, Silico…",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:voltagent/awesome-design-md",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "published_at": null,
+   "score": 4664,
+   "score_type": "stars_this_week",
+   "summary": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "gh:thesysdev/openui",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "published_at": null,
+   "score": 4643,
+   "score_type": "stars_this_week",
+   "summary": "The Open Standard for Generative UI",
+   "arxiv_id": null,
+   "extra": {
+    "language": "TypeScript"
+   }
+  },
+  {
+   "id": "gh:bittersecurity/decepticon",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "published_at": null,
+   "score": 3924,
+   "score_type": "stars_this_week",
+   "summary": "Autonomous Hacking Agent for Red Team",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:mksglu/context-mode",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "published_at": null,
+   "score": 3596,
+   "score_type": "stars_this_week",
+   "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "JavaScript"
+   }
+  },
+  {
+   "id": "gh:jesdga95/basalt",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "jesdga95/basalt",
+   "url": "https://github.com/jesdga95/basalt",
+   "published_at": null,
+   "score": 3397,
+   "score_type": "stars_this_week",
+   "summary": "Local inference engine optimized for NVIDIA Blackwell",
+   "arxiv_id": null,
+   "extra": {
+    "language": "C++"
+   }
+  },
+  {
+   "id": "gh:purpledoubled/locally-uncensored",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "PurpleDoubleD/locally-uncensored",
+   "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+   "published_at": null,
+   "score": 3362,
+   "score_type": "stars_this_week",
+   "summary": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "TypeScript"
+   }
+  },
+  {
+   "id": "gh:unslothai/unsloth",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "published_at": null,
+   "score": 2418,
+   "score_type": "stars_this_week",
+   "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:andrewyng/openworker",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "published_at": null,
+   "score": 2385,
+   "score_type": "stars_this_week",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "url:9f60b26a61151fbe",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug",
+   "published_at": "2026-12-10T12:11:35+00:00",
+   "score": 3109,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 3109,
+    "hn_comments": 893,
+    "hn_url": "https://news.ycombinator.com/item?id=50837118"
+   }
+  },
+  {
+   "id": "url:c1f06581091989c2",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "published_at": "2026-12-11T12:28:05+00:00",
+   "score": 2093,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 2093,
+    "hn_comments": 1012,
+    "hn_url": "https://news.ycombinator.com/item?id=50852005"
+   }
+  },
+  {
+   "id": "url:fe0f0e23c00a3b98",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Tell HN: Ten years ago I asked HN for help",
+   "url": "https://news.ycombinator.com/item?id=50805617",
+   "published_at": "2026-12-08T08:17:34+00:00",
+   "score": 1550,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1550,
+    "hn_comments": 260,
+    "hn_url": "https://news.ycombinator.com/item?id=50805617"
+   }
+  },
+  {
+   "id": "url:babec62046a1ec5f",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+   "published_at": "2026-12-08T17:03:55+00:00",
+   "score": 1316,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1316,
+    "hn_comments": 595,
+    "hn_url": "https://news.ycombinator.com/item?id=50810966"
+   }
+  },
+  {
+   "id": "url:b0a7e1f9bc06a6c3",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "url": "https://soghoian.net/blog/internet-needs-new-locks",
+   "published_at": "2026-12-09T18:16:47+00:00",
+   "score": 1314,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1314,
+    "hn_comments": 553,
+    "hn_url": "https://news.ycombinator.com/item?id=50826306"
+   }
+  },
+  {
+   "id": "url:067366d28532ac7c",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Thank You HN: Six Years of Mathematics",
+   "url": "https://news.ycombinator.com/item?id=50798828",
+   "published_at": "2026-12-07T18:46:09+00:00",
+   "score": 1292,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1292,
+    "hn_comments": 171,
+    "hn_url": "https://news.ycombinator.com/item?id=50798828"
+   }
+  },
+  {
+   "id": "url:b853306c11096857",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+   "published_at": "2026-12-10T10:10:33+00:00",
+   "score": 1212,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1212,
+    "hn_comments": 730,
+    "hn_url": "https://news.ycombinator.com/item?id=50836021"
+   }
+  },
+  {
+   "id": "url:c76ae3362f178d35",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Ask HN: I'm burned out",
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "published_at": "2026-12-08T14:25:02+00:00",
+   "score": 1163,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1163,
+    "hn_comments": 659,
+    "hn_url": "https://news.ycombinator.com/item?id=50808749"
+   }
+  },
+  {
+   "id": "url:f41254cd83eb90ab",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Is your son an open source AI hacker?",
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "published_at": "2026-12-11T05:00:21+00:00",
+   "score": 1161,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1161,
+    "hn_comments": 203,
+    "hn_url": "https://news.ycombinator.com/item?id=50848787"
+   }
+  },
+  {
+   "id": "url:5f4091683812d8c6",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "published_at": "2026-12-09T18:43:50+00:00",
+   "score": 1155,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1155,
+    "hn_comments": 687,
+    "hn_url": "https://news.ycombinator.com/item?id=50826766"
+   }
+  },
+  {
+   "id": "url:9381283c90909dc6",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "url": "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+   "published_at": "2026-12-08T14:48:53+00:00",
+   "score": 1117,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1117,
+    "hn_comments": 684,
+    "hn_url": "https://news.ycombinator.com/item?id=50809071"
+   }
+  },
+  {
+   "id": "url:b0757e78c811d961",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "The EU is sneaking Chat Control through the backdoor",
+   "url": "https://thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+   "published_at": "2026-12-08T16:59:41+00:00",
+   "score": 1084,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1084,
+    "hn_comments": 480,
+    "hn_url": "https://news.ycombinator.com/item?id=50810882"
+   }
+  },
+  {
+   "id": "url:0b1aaafbbc2e0b45",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Evangelion UI",
+   "url": "https://ff.bio/ui/evangelion",
+   "published_at": "2026-12-10T18:28:53+00:00",
+   "score": 1081,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1081,
+    "hn_comments": 196,
+    "hn_url": "https://news.ycombinator.com/item?id=50842081"
+   }
+  },
+  {
+   "id": "url:86eb71a1d8c1e5ce",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Ask HN: Is learning a waste of time?",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "published_at": "2026-12-07T17:37:36+00:00",
+   "score": 1034,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1034,
+    "hn_comments": 923,
+    "hn_url": "https://news.ycombinator.com/item?id=50797973"
+   }
+  },
+  {
+   "id": "url:d7a4ae83f47c7ccb",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Stop the STOP CSAM Act",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act",
+   "published_at": "2026-12-11T15:49:40+00:00",
+   "score": 1022,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1022,
+    "hn_comments": 331,
+    "hn_url": "https://news.ycombinator.com/item?id=50854703"
+   }
+  },
+  {
+   "id": "url:1ee24c0409ba7d2f",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "New Danish social network Theta reaches 86k users in two days",
+   "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days",
+   "published_at": "2026-12-10T11:14:54+00:00",
+   "score": 1003,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1003,
+    "hn_comments": 459,
+    "hn_url": "https://news.ycombinator.com/item?id=50836606"
+   }
+  },
+  {
+   "id": "url:66d8794ac0ddebc4",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "OpenFace – A permanent archive for open-source AI models",
+   "url": "https://openface.co",
+   "published_at": "2026-12-11T08:57:01+00:00",
+   "score": 1000,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1000,
+    "hn_comments": 183,
+    "hn_url": "https://news.ycombinator.com/item?id=50850418"
+   }
+  },
+  {
+   "id": "url:eccf946fc529261f",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "published_at": "2026-12-11T02:39:54+00:00",
+   "score": 980,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 980,
+    "hn_comments": 506,
+    "hn_url": "https://news.ycombinator.com/item?id=50847856"
+   }
+  },
+  {
+   "id": "url:c92fdd8effabdc13",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "How Diplomats See the World",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "published_at": "2026-12-12T01:09:04+00:00",
+   "score": 897,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 897,
+    "hn_comments": 207,
+    "hn_url": "https://news.ycombinator.com/item?id=50861500"
+   }
+  },
+  {
+   "id": "url:d724972858ae0ec2",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Why are we taking AI executives seriously?",
+   "url": "https://news.ycombinator.com/item?id=50822944",
+   "published_at": "2026-12-09T14:23:33+00:00",
+   "score": 850,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 850,
+    "hn_comments": 794,
+    "hn_url": "https://news.ycombinator.com/item?id=50822944"
+   }
+  },
+  {
+   "id": "url:dbb0253cc3a9e795",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "Show GN: EIMIBOOK – 글이 쓰이던 과정을 기록하고 재생하는 3D 서고",
+   "url": "https://news.hada.io/topic?id=38960",
+   "published_at": "2026-12-14T01:54:02+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "AI가 1초 만에 그럴듯한 문장을 만드는 시대라서, 반대로 \"사람이 쓰는 과정\"을 남기는 곳을 만들어 봤습니다. 에디터에서 글을 쓰면 입력·삭제·멈춤이 모두 기록되고, 읽는 사람에게는 그 글이 쓰인 그대로 다시 써지는 모습으로 보여요. 재생 화면에는 총 집필 시간, 삭제·퇴고율, 오래 멈춘 자리(고뇌) 표시가 함께 나와요. 읽는 사람은 재생 중 특정 순간에 30자짜리 \"속삭임\"을 남길 수 있고, 다음 독자도 같은 자리에서 그 속삭임을 봐요. 진실의 인장: 사람이 직접 쓴 글임을 증명하는 인장 코드를 발급해요. 공간은 three.j…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:c2804423f233a6f8",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "좋은 개발 도구에는 만든 사람의 개성이 묻어난다",
+   "url": "https://news.hada.io/topic?id=38958",
+   "published_at": "2026-12-14T01:40:02+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Ghostty와 Rex 같은 좋은 개발 도구 는 작업을 방해하지 않으면서도, 사용자가 원하는 작업 방식이 구체화될수록 이를 뒷받침하는 기능이 이미 갖춰져 있어 만든 사람의 안목 이 드러남 AI와 함께 진행하는 프로젝트가 늘면서 여러 터미널 세션 중 어느 세션에 왜 개입해야 하는지 파악하기 어려워지고, 기기를 바꿀 때마다 미완료 작업을 확인해야 했음 Ghostty 개발자가 만든 Rex 는 터미널 세션을 여러 기기에서 실시간으로 공유해 Mac과 iPhone 어디서든 같은 작업을 이어갈 수 있게 함 성공한 1인 개발자의 소프트웨어 는…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:84fd26351a3e1343",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "BMDS(Bare Metal Do Stuff) - ESP32-P4 보드를 개인용 컴퓨터로 만드는 운영체제",
+   "url": "https://news.hada.io/topic?id=38957",
+   "published_at": "2026-12-14T01:31:36+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "360MHz 듀얼 코어 RISC-V 기반의 Olimex ESP32-P4-PC에 모니터와 키보드, 마우스, SD 카드를 연결하면 데스크톱, 셸, 파일 관리자, 개발 환경을 갖춘 독립형 PC로 사용할 수 있음 Linux가 아닌 DOS식 단일 사용자 모델 을 지향하며, FreeRTOS 커널 위에 드라이버부터 윈도우 시스템, 프로그램 로더, 안정적인 C 인터페이스까지 자체 구현함 보드에서 AngelScript 프로그램을 직접 작성하고 실행 할 수 있으며, 별도 PC에서 SDK로 빌드한 C 프로그램과 Doom을 비롯한 게임도 구동함 패키지…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:62844b2798e5c446",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "데이터로 작성하는 테스트 - AI가 생성한 코드가 의도대로 동작하는지 검증하는 방법",
+   "url": "https://news.hada.io/topic?id=38955",
+   "published_at": "2026-12-14T01:30:02+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "AI 코딩 에이전트를 적극 활용하는 Thoughtworks 개발자 26명을 인터뷰한 결과, 전원이 기존 테스트를 그다지 신뢰하지 않는다 고 답함 AI가 새 기능을 추가하면서 기존 코드와 테스트를 함께 수정하면, 처음에 사람이 검토한 테스트가 여전히 올바른 동작을 검증하는지 확신하기 어려워짐 AI가 구현을 맡을수록 개발자는 원하는 동작을 정의하는 고객에 가까워지므로, 인수 테스트를 사람과 AI 사이의 핵심 계약 으로 삼아야 함 초기 상태, 입력, 기대 결과를 표나 도메인 특화 언어(DSL)로 작성해 실행 코드와 분리 하면 사람이 검…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:ae5bcca30513f144",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "CSS Wrapped 2026 - 올해 Chrome에 추가된 CSS, HTML, UI 기능 33가지",
+   "url": "https://news.hada.io/topic?id=38954",
+   "published_at": "2026-12-14T01:20:02+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Google Chrome 팀이 매년 공개하는 웹 플랫폼 기능 연말 결산으로, 2026년에 도입된 주요 기능 33가지 를 5개 분야로 나눠 소개 text-fit 으로 컨테이너 너비에 맞춰 글자 크기를 자동 조절하고, contrast-color() 로 배경색에 따라 가독성이 높은 글자색을 자동 선택 JavaScript 없이 스크롤 방향에 따라 헤더를 숨기거나, 특정 위치에서 애니메이션을 시작하고, 키보드 방향키로 UI 요소 간 포커스를 이동할 수 있음 반응형 iframe , HTML 문서의 순서와 무관하게 콘텐츠를 전달하는 Out-o…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:c1f229bc24085d61",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "모든 에이전트 하네스에 빠져 있는 것 - 모든 것을 플러그인으로",
+   "url": "https://news.hada.io/topic?id=38952",
+   "published_at": "2026-12-14T01:10:02+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "에이전트 하네스의 모든 구성 요소를 플러그인 으로 만들면 기존 플러그인과 독립적으로 새 기능을 추가하거나 교체할 수 있음 하네스는 Codex나 Claude Code 같은 제품과 구분되는 헤드리스 런타임 으로, 실행 상태 유지, 도구 실행, 컨텍스트 관리 등을 담당함 지금 만드는 하네스 기능의 절반은 모델 발전으로 쓸모없어질 수 있음. 몇 주간 개발한 컨텍스트 압축 로직 도 1,000만 토큰 컨텍스트 창이 등장하면 불필요해질 수 있음 설계 결정을 바꾸는 비용이 낮아야 모델이 발전할 때마다 아키텍처를 재구축하지 않고 플러그인을 교체하…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:2f466d8326f0420d",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "스콧 갤러웨이의 10년간 예측을 돌아보며 - 132개 예측 중 얼마나 맞혔을까?",
+   "url": "https://news.hada.io/topic?id=38948",
+   "published_at": "2026-12-14T00:40:02+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "스콧 갤러웨이와 Prof G Media 연구팀이 지난 10년간 내놓은 132개 예측을 다시 채점한 결과, 적중률은 52% 로 부분 적중과 아직 실현되지 않은 예측까지 포함하면 73% 인간의 행동과 습관에 기반한 기업의 흥망 예측에는 강했지만, 정치처럼 자신의 희망이 개입하기 쉬운 분야에는 약했음 메타버스의 실패, WeWork의 몰락, Facebook의 암호화폐 Libra 실패 등을 예측했지만, 50% 하락을 예상했던 Tesla 주가는 오히려 743% 상승 최근 예측 24개 중 틀린 것은 단 하나였는데, 오히려 예측이 모호해지고 자…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:c8a23c7dacf4d191",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "Ask HN: 요즘 어떤 일을 하고 계신가요? (2026년 12월)",
+   "url": "https://news.hada.io/topic?id=38947",
+   "published_at": "2026-12-14T00:39:44+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "현재 어떤 작업이나 프로젝트 를 진행하고 있는지 궁금함 최근 어떤 주제에 호기심 을 느끼고 있는지도 궁금함",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:01d75f553ecd2a3f",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "Google Magenta RealTime 3 - 사람의 연주를 들으며 실시간으로 반주하는 AI",
+   "url": "https://news.hada.io/topic?id=38946",
+   "published_at": "2026-12-14T00:37:02+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Google DeepMind가 공개한 23억 파라미터 규모의 음악 생성 모델 로, 사람의 연주에 맞춰 실시간으로 반주를 생성 기타나 피아노를 연주하거나 마이크에 멜로디를 흥얼거리기만 해도 AI와 즉흥 연주 가능 연주 도중 템포나 코드가 바뀌면 AI의 반주도 그에 맞춰 변화. 실시간으로 들어오는 모든 오디오를 입력으로 활용. 베이스, 드럼 등 AI가 담당할 역할을 선택하고 텍스트나 참고 음원으로 스타일 지정 320ms 뒤의 음악을 미리 예측 해 오디오 처리와 모델 추론에 따른 지연을 보완하고 박자를 맞춤 48kHz 스테레오 오디오를…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:072d1805c982ebd7",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "숏드라마의 진화 - 웹소설 광고에서 AI 제작까지, 결국 돈은 플랫폼이 번다",
+   "url": "https://news.hada.io/topic?id=38945",
+   "published_at": "2026-12-14T00:30:02+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "중국의 숏드라마는 웹소설 앱 설치를 유도하던 1분짜리 광고 에서 시작해, 8년 만에 시장 규모 1,000억 위안, 시청자 8억 명을 넘어선 거대 산업으로 성장 광고업계의 전환율 최적화 기법이 드라마 제작에 그대로 적용돼, 3초마다 반전, 10초마다 새로운 정보 , 8~12회차에 첫 결제를 유도하는 서사 공식이 탄생 유료 숏드라마는 매출의 90%가 시청자 확보를 위한 광고비로 플랫폼에 돌아가고, 제작사와 광고 집행사가 나머지 10%를 나누는 구조 ByteDance는 웹소설 IP, Douyin의 트래픽, 무료 숏드라마 앱 Honggu…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:87972626c50e886d",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "PhoneBox - 안 쓰는 안드로이드폰을 PC용 모니터링 대시보드와 터치 컨트롤러로",
+   "url": "https://news.hada.io/topic?id=38944",
+   "published_at": "2026-12-14T00:27:02+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "안드로이드 폰을 PC 모니터링 화면이나 Elgato Stream Deck 같은 터치 컨트롤러 로 활용하는 오픈소스 앱 브라우저 기반 비주얼 편집기에서 163개 위젯과 33개 템플릿 을 조합해 원하는 화면 구성 CPU, GPU, RAM, 네트워크 사용량 모니터링 및 앱 실행, 단축키, 매크로, 볼륨, OBS 제어 Claude Code, Codex, OpenCode, Cursor 등의 실행 세션과 토큰 사용량, 사용 한도 확인 스마트폰에서 AI 에이전트의 작업을 승인하거나 거부 하고 질문에도 답변 가능 터치 컨트롤러 - 앱 실행, U…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:36da58e680e235a4",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "토마스 툰구즈의 2027년 AI 시장 전망 12가지",
+   "url": "https://news.hada.io/topic?id=38943",
+   "published_at": "2026-12-14T00:20:03+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Theory Ventures의 Tomasz Tunguz가 지난해 예측 12개를 자체 채점해 12점 만점에 9.3점 을 기록하고, 2027년의 새로운 예측 12가지를 공개 기업의 AI 보안용 토큰 지출이 코딩 에이전트 지출을 추월 하고, 지식재산 유출 우려로 자체 모델과 인프라를 확보하는 기업 AI 주권이 주요 흐름으로 부상 빅테크의 자체 반도체 확산으로 NVIDIA의 신규 AI GPU 매출 점유율은 50%로 하락 하지만, AI 학습과 추론 수요 증가로 GPU 임대료는 두 배로 상승 미국의 공개 가중치 모델이 중국을 추월하고, 연말…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:e581b5ecfa6c1bd8",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "bcachefs - 이제 파일시스템 전체가 Rust로",
+   "url": "https://news.hada.io/topic?id=38942",
+   "published_at": "2026-12-14T00:03:07+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "bcachefs가 외부에서 가져온 호환 코드(shim)를 제외하고 C 코드를 모두 Rust로 전환 했으며, 전환 후 코드 정리도 대부분 마침 전환과 집중 테스트 과정에서 여러 버그를 발견했으며, Rust의 타입 시스템 덕분에 일부 논리 오류는 코드로 표현하는 것 자체가 불가능해짐 제네릭으로 커널과 FUSE 계층의 중복 코드를 통합하고 있으며, 남은 C 의존성을 제거하면 UEFI, RedoxOS, Asterinas 로의 이식도 훨씬 쉬워질 전망 Rust 라이브러리로 커널 RAID 코드를 대체해 이레이저 코딩의 메모리 점유량 을 대폭…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:04150a4a5569603a",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "전 세계 여러 지역에서 Azure 장애 발생",
+   "url": "https://news.hada.io/topic?id=38939",
+   "published_at": "2026-12-13T23:41:20+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "2026년 12월 13일 17:30 UTC경부터 여러 리전의 Azure Storage 인프라에 장애가 발생해 일부 스토리지 접근 요청이 실패하고 종속 서비스에도 영향이 확산됨 Azure SQL Database, Virtual Machines 등 14개 서비스 에 경고가 표시됐으며, 한국에서는 Korea Central의 14개 서비스 모두, Korea South의 13개 서비스가 경고 상태임 스토리지 서버를 관리하는 Host Agent (RDAgent)가 예기치 않게 종료되거나 시작에 실패함. 내부에서 메모리 손상 징후가 발견됐지만…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:2c36437d1e19a8d0",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "Google Fi, 두 번째 5G망으로 Verizon 추가",
+   "url": "https://news.hada.io/topic?id=38938",
+   "published_at": "2026-12-13T23:38:20+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Google Fi가 미국 내 두 5G망과 수백만 개의 Wi-Fi망 사이에서 연결을 자동으로 전환하는 ‘슈퍼 네트워크’를 모든 요금제에 도입함 기본 연결이 끊기면 보조 데이터 연결로 실시간 전환 해 고속도로나 외곽 지역에서 통신 음영 구간을 줄임 5G망 자동 전환은 Pixel 9 이상 에서 지원하며, Fi를 eSIM으로 활성화하고 다른 통신사의 SIM은 비활성화해야 함 Wi-Fi Auto Connect+ 기능은 공항이나 쇼핑몰 등 혼잡한 장소에서 별도 로그인 없이 Wi-Fi에 자동 접속하고 연결을 암호화함 Unlimited Prem…",
+   "arxiv_id": null,
+   "extra": {}
+  }
+ ]
+}

@@ -1,0 +1,1178 @@
+{
+ "generated_at": "2026-12-28T02:08:56+09:00",
+ "window": {
+  "start": "2026-12-21T02:08:56+09:00",
+  "end": "2026-12-28T02:08:56+09:00"
+ },
+ "sources_status": [
+  {
+   "name": "hf_daily_papers",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "error": "HTTPError: 400 Client Error: Bad Request for url: https://huggingface.co/api/daily_papers?date=2026-12-28"
+  },
+  {
+   "name": "anthropic_news",
+   "ok": true,
+   "fetched": 2,
+   "kept": 2,
+   "error": null
+  },
+  {
+   "name": "openai_news",
+   "ok": true,
+   "fetched": 10,
+   "kept": 10,
+   "error": null
+  },
+  {
+   "name": "deepmind_blog",
+   "ok": true,
+   "fetched": 2,
+   "kept": 2,
+   "error": null
+  },
+  {
+   "name": "meta_ai_blog",
+   "ok": true,
+   "fetched": 0,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "name": "github_trending",
+   "ok": true,
+   "fetched": 15,
+   "kept": 15,
+   "error": null
+  },
+  {
+   "name": "hacker_news",
+   "ok": true,
+   "fetched": 465,
+   "kept": 20,
+   "error": null
+  },
+  {
+   "name": "geeknews",
+   "ok": true,
+   "fetched": 20,
+   "kept": 15,
+   "error": null
+  }
+ ],
+ "items": [
+  {
+   "id": "url:54e59e78cd4551ff",
+   "source": "anthropic_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://anthropic.com/news/piloting-a-speed-limit",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:34ea1fa977bb2bb6",
+   "source": "anthropic_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Updating Claude’s constitution",
+   "url": "https://anthropic.com/news/updating-claudes-constitution",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:47c8b3394061b9a3",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:11af01232ac10b2f",
+   "source": "openai_news",
+   "also_seen_in": [
+    "hacker_news"
+   ],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "published_at": "2026-12-23T00:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 468,
+    "hn_comments": 502,
+    "hn_url": "https://news.ycombinator.com/item?id=51032133"
+   }
+  },
+  {
+   "id": "url:aeb6ccc70b9b6bc6",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published_at": "2026-12-22T19:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:c0efd3bb69fc754a",
+   "source": "openai_news",
+   "also_seen_in": [
+    "hacker_news"
+   ],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "published_at": "2026-12-22T12:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 81,
+    "hn_comments": 29,
+    "hn_url": "https://news.ycombinator.com/item?id=51015090"
+   }
+  },
+  {
+   "id": "url:28d968d7b7b008c0",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "published_at": "2026-12-22T00:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:6c6bf9729b708b2e",
+   "source": "openai_news",
+   "also_seen_in": [
+    "hacker_news"
+   ],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "published_at": "2026-12-21T14:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 649,
+    "hn_comments": 422,
+    "hn_url": "https://news.ycombinator.com/item?id=50990681"
+   }
+  },
+  {
+   "id": "url:161319e6b534ba7a",
+   "source": "openai_news",
+   "also_seen_in": [
+    "hacker_news"
+   ],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "published_at": "2026-12-21T06:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 363,
+    "hn_comments": 170,
+    "hn_url": "https://news.ycombinator.com/item?id=50990663"
+   }
+  },
+  {
+   "id": "url:f63c4d8b71c53fa6",
+   "source": "openai_news",
+   "also_seen_in": [
+    "hacker_news"
+   ],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "published_at": "2026-12-21T05:44:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 58,
+    "hn_comments": 101,
+    "hn_url": "https://news.ycombinator.com/item?id=50990964"
+   }
+  },
+  {
+   "id": "url:1c9692f315920718",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:996a2b0ffaad8494",
+   "source": "openai_news",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "published_at": "2026-12-21T00:00:00+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:0f1ee0be9447fd03",
+   "source": "deepmind_blog",
+   "also_seen_in": [
+    "hacker_news"
+   ],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "published_at": "2026-12-27T14:50:31+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 92,
+    "hn_comments": 113,
+    "hn_url": "https://news.ycombinator.com/item?id=51074534"
+   }
+  },
+  {
+   "id": "url:05b4320b4b5f3f7d",
+   "source": "deepmind_blog",
+   "also_seen_in": [],
+   "category": "ai_industry",
+   "is_ai": true,
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+   "published_at": "2026-12-22T14:02:46+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "gh:ray-lea/argus",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Ray-lea/Argus",
+   "url": "https://github.com/Ray-lea/Argus",
+   "published_at": null,
+   "score": 11333,
+   "score_type": "stars_this_week",
+   "summary": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Rust"
+   }
+  },
+  {
+   "id": "gh:leonxlnx/cinetic",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Leonxlnx/cinetic",
+   "url": "https://github.com/Leonxlnx/cinetic",
+   "published_at": null,
+   "score": 8807,
+   "score_type": "stars_this_week",
+   "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "TypeScript"
+   }
+  },
+  {
+   "id": "gh:google/gnm",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "google/GNM",
+   "url": "https://github.com/google/GNM",
+   "published_at": null,
+   "score": 7764,
+   "score_type": "stars_this_week",
+   "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:kalil0321/reverse-api-engineer",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "kalil0321/reverse-api-engineer",
+   "url": "https://github.com/kalil0321/reverse-api-engineer",
+   "published_at": null,
+   "score": 6164,
+   "score_type": "stars_this_week",
+   "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:fastrepl/anarlog",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "fastrepl/anarlog",
+   "url": "https://github.com/fastrepl/anarlog",
+   "published_at": null,
+   "score": 3827,
+   "score_type": "stars_this_week",
+   "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Rust"
+   }
+  },
+  {
+   "id": "gh:openhackai/openhack",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "openhackai/OpenHack",
+   "url": "https://github.com/openhackai/OpenHack",
+   "published_at": null,
+   "score": 3738,
+   "score_type": "stars_this_week",
+   "summary": "The #1 Open Source Pentest Harness",
+   "arxiv_id": null,
+   "extra": {
+    "language": "TypeScript"
+   }
+  },
+  {
+   "id": "gh:hkuds/vibe-trading",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "HKUDS/Vibe-Trading",
+   "url": "https://github.com/HKUDS/Vibe-Trading",
+   "published_at": null,
+   "score": 3586,
+   "score_type": "stars_this_week",
+   "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:sickn33/agentic-awesome-skills",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "published_at": null,
+   "score": 3392,
+   "score_type": "stars_this_week",
+   "summary": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:nvidia/garak",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "NVIDIA/garak",
+   "url": "https://github.com/NVIDIA/garak",
+   "published_at": null,
+   "score": 2811,
+   "score_type": "stars_this_week",
+   "summary": "the LLM vulnerability scanner",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:hacksider/deep-live-cam",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "published_at": null,
+   "score": 2782,
+   "score_type": "stars_this_week",
+   "summary": "real time face swap and one-click video deepfake with only a single image",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:thysrael/horizon",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Thysrael/Horizon",
+   "url": "https://github.com/Thysrael/Horizon",
+   "published_at": null,
+   "score": 2691,
+   "score_type": "stars_this_week",
+   "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:immich-app/immich",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "published_at": null,
+   "score": 2331,
+   "score_type": "stars_this_week",
+   "summary": "High performance self-hosted photo and video management solution.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "TypeScript"
+   }
+  },
+  {
+   "id": "gh:deepseek-ai/3fs",
+   "source": "github_trending",
+   "also_seen_in": [
+    "hacker_news"
+   ],
+   "category": "dev",
+   "is_ai": true,
+   "title": "deepseek-ai/3FS",
+   "url": "https://github.com/deepseek-ai/3FS",
+   "published_at": null,
+   "score": 2021,
+   "score_type": "stars_this_week",
+   "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "C++",
+    "hn_points": 296,
+    "hn_comments": 63,
+    "hn_url": "https://news.ycombinator.com/item?id=50979897"
+   }
+  },
+  {
+   "id": "gh:mlflow/mlflow",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "mlflow/mlflow",
+   "url": "https://github.com/mlflow/mlflow",
+   "published_at": null,
+   "score": 1207,
+   "score_type": "stars_this_week",
+   "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "Python"
+   }
+  },
+  {
+   "id": "gh:jakubantalik/transitions.dev",
+   "source": "github_trending",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Jakubantalik/transitions.dev",
+   "url": "https://github.com/Jakubantalik/transitions.dev",
+   "published_at": null,
+   "score": 1165,
+   "score_type": "stars_this_week",
+   "summary": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+   "arxiv_id": null,
+   "extra": {
+    "language": "HTML"
+   }
+  },
+  {
+   "id": "url:93b81fb35a5e4aab",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "“I can't give you that tokenizer”",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "published_at": "2026-12-21T23:34:20+00:00",
+   "score": 2924,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 2924,
+    "hn_comments": 815,
+    "hn_url": "https://news.ycombinator.com/item?id=50999227"
+   }
+  },
+  {
+   "id": "url:debce992689f9edc",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "published_at": "2026-12-23T19:17:45+00:00",
+   "score": 2003,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 2003,
+    "hn_comments": 736,
+    "hn_url": "https://news.ycombinator.com/item?id=51027595"
+   }
+  },
+  {
+   "id": "url:35e85e644809e4a7",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Goodbye, Anthropic",
+   "url": "https://verne.sh/goodbye-anthropic",
+   "published_at": "2026-12-20T23:50:36+00:00",
+   "score": 1795,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1795,
+    "hn_comments": 924,
+    "hn_url": "https://news.ycombinator.com/item?id=50983207"
+   }
+  },
+  {
+   "id": "url:6a204b9f7d4ec3e1",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "url": "https://comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "published_at": "2026-12-22T06:05:14+00:00",
+   "score": 1773,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1773,
+    "hn_comments": 528,
+    "hn_url": "https://news.ycombinator.com/item?id=51002442"
+   }
+  },
+  {
+   "id": "url:76ae0a6247fe05a8",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "published_at": "2026-12-26T15:10:46+00:00",
+   "score": 1758,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1758,
+    "hn_comments": 1277,
+    "hn_url": "https://news.ycombinator.com/item?id=51061881"
+   }
+  },
+  {
+   "id": "url:ec541a3dc7caf386",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Starship Caught",
+   "url": "https://space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "published_at": "2026-12-22T19:46:26+00:00",
+   "score": 1709,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1709,
+    "hn_comments": 1074,
+    "hn_url": "https://news.ycombinator.com/item?id=51012156"
+   }
+  },
+  {
+   "id": "url:1dbe473a80561a27",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Tell HN: Claude is stopping my everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "published_at": "2026-12-23T08:07:08+00:00",
+   "score": 1649,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1649,
+    "hn_comments": 746,
+    "hn_url": "https://news.ycombinator.com/item?id=51019938"
+   }
+  },
+  {
+   "id": "url:9385db998b2e6429",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "published_at": "2026-12-24T15:58:26+00:00",
+   "score": 1644,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1644,
+    "hn_comments": 475,
+    "hn_url": "https://news.ycombinator.com/item?id=51039205"
+   }
+  },
+  {
+   "id": "url:89ef39eb0c8b2861",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery",
+   "published_at": "2026-12-22T15:58:09+00:00",
+   "score": 1594,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1594,
+    "hn_comments": 337,
+    "hn_url": "https://news.ycombinator.com/item?id=51008586"
+   }
+  },
+  {
+   "id": "url:30ad5ba73d850a0d",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "published_at": "2026-12-25T05:34:38+00:00",
+   "score": 1542,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1542,
+    "hn_comments": 488,
+    "hn_url": "https://news.ycombinator.com/item?id=51046440"
+   }
+  },
+  {
+   "id": "url:5bd99d32468b1c4e",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica",
+   "published_at": "2026-12-23T17:13:48+00:00",
+   "score": 1485,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1485,
+    "hn_comments": 168,
+    "hn_url": "https://news.ycombinator.com/item?id=51025885"
+   }
+  },
+  {
+   "id": "url:4df21df891e249af",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "url": "https://news.ycombinator.com/item?id=51002896",
+   "published_at": "2026-12-22T07:21:28+00:00",
+   "score": 1415,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1415,
+    "hn_comments": 562,
+    "hn_url": "https://news.ycombinator.com/item?id=51002896"
+   }
+  },
+  {
+   "id": "url:ec44997c4b82bf86",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Getting Started with Open Models",
+   "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+   "published_at": "2026-12-21T14:59:51+00:00",
+   "score": 1403,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1403,
+    "hn_comments": 202,
+    "hn_url": "https://news.ycombinator.com/item?id=50991550"
+   }
+  },
+  {
+   "id": "url:32346b4cda5953c3",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0",
+   "published_at": "2026-12-25T18:01:56+00:00",
+   "score": 1401,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1401,
+    "hn_comments": 576,
+    "hn_url": "https://news.ycombinator.com/item?id=51052051"
+   }
+  },
+  {
+   "id": "url:61da5091a3f27f03",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Not a great way for paying back what you learned from others",
+   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+   "published_at": "2026-12-21T09:32:34+00:00",
+   "score": 1375,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1375,
+    "hn_comments": 588,
+    "hn_url": "https://news.ycombinator.com/item?id=50988103"
+   }
+  },
+  {
+   "id": "url:1d334f1fc6a5af9c",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "url": "https://news.ycombinator.com/item?id=51004044",
+   "published_at": "2026-12-22T09:36:14+00:00",
+   "score": 1333,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1333,
+    "hn_comments": 586,
+    "hn_url": "https://news.ycombinator.com/item?id=51004044"
+   }
+  },
+  {
+   "id": "url:b441cd3bb9720430",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "I'm canceling my Anthropic Max subscription",
+   "url": "https://news.ycombinator.com/item?id=51002983",
+   "published_at": "2026-12-22T07:34:38+00:00",
+   "score": 1313,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1313,
+    "hn_comments": 362,
+    "hn_url": "https://news.ycombinator.com/item?id=51002983"
+   }
+  },
+  {
+   "id": "url:4600b918ad266d3e",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": false,
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "published_at": "2026-12-21T19:36:02+00:00",
+   "score": 1293,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1293,
+    "hn_comments": 1401,
+    "hn_url": "https://news.ycombinator.com/item?id=50995718"
+   }
+  },
+  {
+   "id": "url:d259095bd86aa2f9",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "published_at": "2026-12-24T11:33:09+00:00",
+   "score": 1282,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1282,
+    "hn_comments": 757,
+    "hn_url": "https://news.ycombinator.com/item?id=51036170"
+   }
+  },
+  {
+   "id": "url:73ecc1a3f7292093",
+   "source": "hacker_news",
+   "also_seen_in": [],
+   "category": "dev",
+   "is_ai": true,
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+   "published_at": "2026-12-22T02:18:16+00:00",
+   "score": 1243,
+   "score_type": "points",
+   "summary": "",
+   "arxiv_id": null,
+   "extra": {
+    "hn_points": 1243,
+    "hn_comments": 664,
+    "hn_url": "https://news.ycombinator.com/item?id=51000839"
+   }
+  },
+  {
+   "id": "url:35f30f009d8e1069",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "Asahi Linux, M3 맥에서도 KVM 하드웨어 가속 지원",
+   "url": "https://news.hada.io/topic?id=39795",
+   "published_at": "2026-12-27T14:36:52+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Asahi Linux 팀이 자체 커널에 패치를 적용해 M3 계열 전 기종에서 KVM으로 하드웨어 가속 가상 머신 을 실행할 수 있게 됨 M5 계열 기기에서 리눅스 부팅 로고를 띄울 수 있는 초기 DeviceTree 를 업스트림에 제출함 Linux 7.4에는 일부 M1 맥북에서 96kHz 오디오를 재생할 때 스피커 보호 프로그램이 비정상 종료되는 문제를 고친 패치가 반영됨 동영상 크기 조절과 색 공간 변환을 GPU 대신 전용 하드웨어 MSR 에 맡길 수 있도록 Asahi의 VAAPI 래퍼에 MSR 드라이버를 연동함 트랙패드가 손바닥…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:78d7747271b12fdd",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "37단계와 38단계 SHA-512에서 표준 초깃값으로 첫 충돌 확인",
+   "url": "https://news.hada.io/topic?id=39794",
+   "published_at": "2026-12-27T14:33:52+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "연구진이 SHA-512를 37단계와 38단계로 줄인 두 버전에서 각각 표준 초깃값으로 충돌을 처음 입증 함 기존 연구에서 표준 초깃값으로 실제 충돌을 확인한 범위는 36단계까지였음 두 버전 모두에서 서로 다른 메시지가 같은 해시값을 내는 메시지 쌍 을 실제로 확인함 39단계에서는 이론적 공격 복잡도를 낮췄지만, 실제 충돌은 표준 초깃값 대신 연구진이 정한 초깃값으로 확인함 이번 연구 는 연산 단계를 줄인 SHA-512 를 대상으로 하며, 전체 SHA-512의 충돌을 입증한 결과는 아님 표준 초깃값으로 실제 충돌을 확인한 범위 SH…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:407f3e899b30b8dd",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "Show GN: ImageWorker – Python 없이 실행하는 로컬 AI 이미지·동영상 생성 도구",
+   "url": "https://news.hada.io/topic?id=39793",
+   "published_at": "2026-12-27T14:31:15+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "ComfyUI의 시작시 오래 걸리는 문제와 복잡한 노드 구성 없이 로컬 AI 이미지와 동영상 생성 모델을 간편하게 사용하고 싶어서 ImageWorker를 만들었습니다. Rust + GPUI로 UI를 구현하고, stable-diffusion.cpp와 GGML CUDA를 추론 엔진으로 사용하는 Windows용 애플리케이션입니다. Python이나 PyTorch 실행 환경이 필요하지 않으며, 기존 ComfyUI 모델 폴더를 그대로 활용할 수 있습니다. 주요 기능 이미지 생성 및 편집: FLUX.3, Qwen-Image 2.1, Z-Ima…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:49551db375affcfb",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "dav1d 1.6.0 - 1080p AV1 디코딩이 64스레드에서 약 40% 빨라짐",
+   "url": "https://news.hada.io/topic?id=39791",
+   "published_at": "2026-12-27T13:38:14+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "VideoLAN이 처리할 작업이 있을 때만 스레드를 깨우도록 스케줄러를 개편한 AV1 소프트웨어 디코더 dav1d 1.6.0 출시 1080p 영상으로 새 스케줄러를 시험한 결과 64스레드에서 약 40%, 32스레드에서 약 12% 빨라졌으며 4스레드와 8스레드에서도 2~3% 향상 루프 필터 마스크 생성을 순차 처리에 가까운 엔트로피 디코딩 단계에서 병렬 처리가 가능한 복원 단계로 옮겨 다음 프레임을 더 일찍 처리할 수 있게 됨 프레임 디코딩 중 블록 정보를 저장하는 버퍼를 기존의 4분의 1로 줄이는 등 메모리 구조를 개선해 1080…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:df0dd7e41489e7a4",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "AI에 밀리다? 일본 산세이도가 뽑은 올해의 신조어 ‘규라레루’",
+   "url": "https://news.hada.io/topic?id=39790",
+   "published_at": "2026-12-27T13:35:14+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "일본 사전 출판사 산세이도가 인터넷 은어 규라레루(ギュられる) 를 2026년 신조어 1위 로 선정 AI에 일자리를 빼앗길 때뿐 아니라 특정 작업에서 AI에 뒤처질 때 도 쓰는 동사 AI가 인간의 지능을 넘어서는 시점을 뜻하는 ‘싱귤래리티’의 일본어 발음에서 ‘규’를 따와 피동형 어미 ‘라레루’를 붙인 말 한 선정위원은 ‘늙은 아내’를 ‘함께 나이 들어 온 아내’로 풀이한 예를 들어 AI도 이런 뉘앙스를 살릴 수 있을지 반문 경쟁 출판사 쇼가쿠칸은 ‘AI 피로’, ‘SNS 피로’처럼 쓰는 접미사 ‘-즈카레(피로)’ 를 올해의 신조어…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:9e3152c2c7766f9a",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "Obsidian 2026 설문, 응답자 절반이 노트 협업에 관심",
+   "url": "https://news.hada.io/topic?id=39788",
+   "published_at": "2026-12-27T12:32:48+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Obsidian의 2026년 설문에서 응답자 절반이 노트 협업에 관심 을 보였지만, 실제로 협업하는 사람은 아직 소수 Obsidian은 2027년에 협업 기능을 도입할 계획 이며, 응답자들은 노트를 공유할 상대로 직장 동료보다 가족이나 파트너를 더 많이 꼽음 응답자 10명 중 9명이 로컬 파일과 오프라인 사용 을 가장 큰 장점으로 꼽았고, 마크다운과 개인정보 보호, 데이터 소유권이 그 뒤를 이음 Obsidian에 내장 AI 기능은 없지만 응답자 5명 중 2명이 AI를 함께 쓰며, AI 사용자 대부분은 외부 도구로 마크다운 파일에…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:fdbc9d132c8f0fdf",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "토스, 외부 보안업체 접근 키 탈취로 계열사·제휴업체 임직원 개인정보 유출",
+   "url": "https://news.hada.io/topic?id=39785",
+   "published_at": "2026-12-27T10:18:21+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "토스가 이용하는 외부 보안 솔루션 업체의 침해사고 로 토스 계열사와 제휴업체 임직원의 개인정보가 유출됨 공격자는 토스가 보안업체에 부여한 접근 키를 탈취해 사내 업무 도구에 접근 하고 임직원 정보를 조회함 이름, 회사 이메일 주소, 프로필 사진 등이 유출됐으며 개인별로 유출 항목이 다를 수 있음 토스는 현재까지 토스 앱과 금융서비스 시스템이 침해된 정황은 확인되지 않았다 고 밝힘 보안 솔루션 연동이 침해 경로가 된 과정 2026년 12월 24일 오전 4시 47분부터 9시 30분 사이(한국시간) 공격자가 탈취한 접근 키를 이용해 …",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:f507d4d654c3d90d",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "FTLC - 오브젝트 파일 없이 빌드하는 C/C++ 컴파일러",
+   "url": "https://news.hada.io/topic?id=39783",
+   "published_at": "2026-12-27T09:32:14+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Rysana의 FTLC는 단일 프로세스에서 C/C++ 소스 코드를 완성된 프로그램으로 변환 해 빌드 단계를 줄임 헤더를 반복해서 읽지 않고 오브젝트 파일이나 별도의 어셈블러, 링커도 필요 없음 Rysana의 자체 비교에서 같은 C++ 소스로 실행 결과를 얻기까지 걸린 시간은 GCC나 Clang의 약 1/5 같은 프로그램을 GCC로 빌드했을 때와 비교해 실행 속도는 1.21배, 바이너리 크기는 약 57% 임 Linux, macOS, Windows에서 x86-64, arm64, WebAssembly를 지원함 빌드 단계를 없애는 방식…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:811fcd5e2135c7d5",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "glibc의 세제곱근 함수 cbrt는 단조성을 지키지 않음",
+   "url": "https://news.hada.io/topic?id=39782",
+   "published_at": "2026-12-27T09:03:48+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "glibc의 배정밀도 함수 cbrt 에 값이 아주 가까운 두 수를 넣었더니 더 큰 수의 세제곱근이 더 작게 나옴 원래 값으로 정렬한 목록에 세제곱근을 표시했을 때 일부 항목의 순서가 뒤바뀌어 보이면서 발견 glibc 매뉴얼 은 정확도 목표만으로 보장되지 않는 단조성을 별도 목표로 삼지 않음 IEEE 754는 sqrt 와 달리 cbrt 에 올바른 반올림을 요구하지 않으며, C23도 cbrt 의 단조성을 요구하지 않음 아직 출시되지 않은 glibc 2.45 에서는 배정밀도 cbrt 도 결과를 올바르게 반올림하는 CORE-MATH 구현…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:9c232dcd8074a1f5",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "Show GN: LastJ - WAR 파일 하나로 Java 라이브러리 취약점과 지원 종료 점검",
+   "url": "https://news.hada.io/topic?id=39781",
+   "published_at": "2026-12-27T09:03:19+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "오래된 Java 시스템에서 무엇이 위험하고 무엇부터 올려야 하는지 보고서로 보여 주는 CLI입니다. WAR·EAR 파일이나 Git·SVN 저장소를 넣으면 취약점이 있는 라이브러리, 지원이 끝난 제품, 올릴 버전이 나옵니다. 실행 파일 하나라 Java나 Maven이 없어도 돌고, 소스와 보고서를 외부로 보내지 않아 폐쇄망에서도 씁니다. 저장소를 넣으면 라이브러리를 올리고 패키지 이름, JSP 표기 같은 기계적인 수정까지 사본에 적용합니다. 전자정부 표준프레임워크 3.x를 4.3.2로 올리는 경우를 지원합니다. 직접 만든 도구이며 오…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:733b3a4fe4606027",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": true,
+   "title": "Qwen3-32B의 버퍼 오버플로 탐지는 뉴런 56개에 집중돼 있을까?",
+   "url": "https://news.hada.io/topic?id=39780",
+   "published_at": "2026-12-27T08:32:15+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "Qwen3-32B가 짧은 합성 C 코드에서 버퍼 오버플로를 판단할 때 뉴런 56개가 큰 역할 을 함 Juliet 검증 실험에서 이 뉴런들을 끄자 취약한 코드와 수정한 코드의 판정 점수 차이가 중앙값 기준 78% 감소 했지만, 같은 레이어에서 무작위로 고른 뉴런 56개를 끄자 점수 차이가 거의 변하지 않았음 Juliet에서 취약한 코드에 더 높은 점수를 준 비율은 95%였지만, 두 코드의 안전 여부를 모두 맞힌 비율은 10%에 그침 뉴런의 출력을 키우자 일부 코드 작성 과제에서 모델이 자발적으로 추가한 배열 범위 검사가 실제로 작동…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:c7110591188e67d0",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "Show GN: &quot;좋아요&quot; 말고 진짜 써본 첫 유저·14일 테스터를 모으는 플랫폼을 무료로 만들고 있습니다",
+   "url": "https://news.hada.io/topic?id=39779",
+   "published_at": "2026-12-27T08:30:07+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "사이드프로젝트를 만들어 출시할 때마다 늘 두 가지 벽에 부딪혔습니다. 구글 플레이 개인 계정은 출시 전 테스터 12명이 14일 연속 참여해야 하는데, 단체방 품앗이는 누가 나갔는지 며칠 뒤에야 알고, 크레딧 품앗이는 포인트 모으려고 남의 앱을 여러 개 돌려야 해서 정작 내 앱 개발할 시간이 사라집니다. 정식 출시 후에도 \"좋아요\"나 조회수는 찍히는데, 실제로 설치해서 써보고 솔직한 피드백을 남겨주는 첫 유저 10명을 모으기가 제일 어렵습니다. 그래서 개발자와 얼리어답터가 서로 이득을 보는 무료 플랫폼 오라이버(Oriber, …",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:f20f9e997397a21e",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "Windows 11에도 네이티브 NVMe 드라이버 도입 예정",
+   "url": "https://news.hada.io/topic?id=39778",
+   "published_at": "2026-12-27T08:01:43+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "마이크로소프트가 FMS 콘퍼런스 에서 Windows 11 인사이더 프리뷰의 Canary 채널에 네이티브 NVMe 드라이버 를 도입할 계획을 발표함 기존 Windows는 NVMe 입출력 요청을 SCSI 형식으로 변환하는 과정에서 CPU 자원을 소모하고 NVMe 컨트롤러의 멀티큐 성능을 충분히 활용하지 못했음 네이티브 NVMe 드라이버를 먼저 도입한 Windows Server 2025에서는 CPU 사용량이 최대 47% 감소하고 랜덤 읽기 성능이 최대 78% 향상 됨 StorageReview의 비교 테스트에서는 4K 랜덤 읽기 성능이…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:4fbc9fd53cdd6fc8",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "런던의 실시간 얼굴 인식 카메라, 치안과 사생활의 경계를 흐리다",
+   "url": "https://news.hada.io/topic?id=39777",
+   "published_at": "2026-12-27T07:32:54+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "런던 경찰은 2027년 초부터 도심 관광지에서 고정식 카메라로 행인의 얼굴을 감시 명단과 실시간 대조 할 예정임 런던 경찰에 따르면 2024년부터 얼굴 인식 기술을 활용한 체포는 3,000건에 육박하며, 체포된 사람 중 2,000명 넘게 재판에 넘겨짐 영국에서는 경찰 간부의 승인만으로 카메라를 배치 할 수 있으며, 정부가 예고한 별도 법률과 독립 감독 기구는 아직 마련되지 않음 영국 편의점 조사 에서 매장 5곳 중 1곳 이상이 얼굴 인식을 사용한다고 답했고, 슈퍼마켓에서는 직원이 고객을 절도범으로 오인해 출입을 금지한 사례도 나옴…",
+   "arxiv_id": null,
+   "extra": {}
+  },
+  {
+   "id": "url:add96f4639208a85",
+   "source": "geeknews",
+   "also_seen_in": [],
+   "category": "kr",
+   "is_ai": false,
+   "title": "임의의 도형을 겹치지 않는 꽃무늬로 채우는 알고리즘",
+   "url": "https://news.hada.io/topic?id=39776",
+   "published_at": "2026-12-27T06:31:55+00:00",
+   "score": null,
+   "score_type": null,
+   "summary": "보로노이 다이어그램으로 도형을 나눠 꽃과 잎은 각 칸 안에, 덩굴은 칸 경계에 배치해 서로 가리지 않도록 함 칸의 꼭짓점을 기준으로 보로노이 다이어그램을 한 번 더 만들어 간격을 고르게 조정하면 덩굴이 급하게 꺾이는 현상을 줄일 수 있음 덩굴 끝에서는 줄기가 뻗는 방향에 있는 넓은 칸을 골라 꽃을 피우고, 잎은 남은 칸의 긴 방향으로 뻗게 함 일부 기준점에 가중치를 주고 덩굴이 그 주변에서 끝나도록 유도해 잎보다 크고 화려한 꽃 을 배치할 수 있음 구멍이 있는 도형에도 적용할 수 있으며, 온라인 글꼴 변환기 에서 글자 …",
+   "arxiv_id": null,
+   "extra": {}
+  }
+ ]
+}
